@@ -1,0 +1,123 @@
+.services {
+  position: relative;
+  padding: 120px 8vw;
+  background: #05050f;
+  overflow: hidden;
+}
+
+.services__bg-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: clamp(120px, 22vw, 320px);
+  font-weight: 900;
+  font-family: 'Bebas Neue', 'Impact', sans-serif;
+  color: rgba(255, 140, 0, 0.03);
+  letter-spacing: 20px;
+  pointer-events: none;
+  user-select: none;
+  white-space: nowrap;
+}
+
+.services__header {
+  text-align: center;
+  margin-bottom: 72px;
+}
+
+.services__label {
+  font-size: 11px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #ff8c00;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.services__title {
+  font-size: clamp(36px, 5vw, 64px);
+  font-weight: 900;
+  color: #fff;
+  font-family: 'Bebas Neue', 'Impact', sans-serif;
+  letter-spacing: 2px;
+  line-height: 1;
+  margin: 0 0 16px;
+}
+
+.services__title span {
+  color: #ff8c00;
+}
+
+.services__subtitle {
+  font-size: 15px;
+  color: rgba(255,255,255,0.4);
+  letter-spacing: 1px;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.services__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  perspective: 1000px;
+}
+
+.service-card {
+  position: relative;
+  padding: 36px 28px;
+  background: rgba(255, 140, 0, 0.04);
+  border: 1px solid rgba(255, 140, 0, 0.12);
+  border-radius: 8px;
+  transition: border-color 0.3s, background 0.3s, transform 0.3s;
+  cursor: default;
+  overflow: hidden;
+}
+
+.service-card:hover {
+  border-color: rgba(255, 140, 0, 0.4);
+  background: rgba(255, 140, 0, 0.08);
+  transform: translateY(-4px);
+}
+
+.service-card:hover .service-card__line {
+  width: 100%;
+}
+
+.service-card__icon {
+  font-size: 32px;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.service-card__title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 12px;
+  letter-spacing: 0.5px;
+}
+
+.service-card__desc {
+  font-size: 14px;
+  color: rgba(255,255,255,0.5);
+  line-height: 1.7;
+  margin: 0 0 20px;
+}
+
+.service-card__detail {
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #ff8c00;
+}
+
+.service-card__line {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  width: 0;
+  background: linear-gradient(90deg, #ff8c00, #ff4500);
+  transition: width 0.4s ease;
+}

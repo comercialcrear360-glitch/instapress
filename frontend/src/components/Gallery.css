@@ -1,0 +1,106 @@
+.gallery {
+  padding: 120px 8vw;
+  background: #08080f;
+}
+
+.gallery__header {
+  text-align: center;
+  margin-bottom: 64px;
+}
+
+.gallery__label {
+  font-size: 11px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #ff8c00;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.gallery__title {
+  font-size: clamp(36px, 5vw, 64px);
+  font-weight: 900;
+  color: #fff;
+  font-family: 'Bebas Neue', 'Impact', sans-serif;
+  letter-spacing: 2px;
+  line-height: 1;
+  margin: 0;
+}
+
+.gallery__title span { color: #ff8c00; }
+
+.gallery__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.gallery-item {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  aspect-ratio: 4/3;
+  cursor: pointer;
+}
+
+.gallery-item__bg {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 30% 30%, var(--accent, #ff8c00) 0%, #0a0a1a 70%);
+  opacity: 0.6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.4s;
+}
+
+.gallery-item:hover .gallery-item__bg { opacity: 0.9; }
+
+.gallery-item__pattern {
+  position: absolute;
+  inset: 0;
+  background-image:
+    repeating-linear-gradient(0deg, transparent, transparent 20px, rgba(255,255,255,0.03) 20px, rgba(255,255,255,0.03) 21px),
+    repeating-linear-gradient(90deg, transparent, transparent 20px, rgba(255,255,255,0.03) 20px, rgba(255,255,255,0.03) 21px);
+}
+
+.gallery-item__icon {
+  font-size: 64px;
+  opacity: 0.3;
+  position: relative;
+  z-index: 1;
+}
+
+.gallery-item__cover {
+  position: absolute;
+  inset: 0;
+  background: #ff8c00;
+  z-index: 2;
+  transform-origin: left center;
+}
+
+.gallery-item__content {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 20px 24px;
+  background: linear-gradient(to top, rgba(0,0,0,0.85), transparent);
+  z-index: 3;
+}
+
+.gallery-item__category {
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #ff8c00;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.gallery-item__title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+  margin: 0;
+}

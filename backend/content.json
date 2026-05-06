@@ -1,0 +1,47 @@
+{
+  "hero": {
+    "title1": "IMPRESIÓN",
+    "title2": "OFFSET",
+    "title3": "DE PRECISIÓN",
+    "subtitle": "Libros · Agendas · Libretas · Publicaciones",
+    "location": "Medellín · Cobertura nacional"
+  },
+  "services": [
+    {
+      "id": 1, "icon": "⬛", "title": "Impresión Offset BN",
+      "desc": "Alta velocidad y precisión para interiores en blanco y negro. Ideal para libros, manuales y publicaciones de alto tiraje.",
+      "detail": "Hasta 10,000 ejemplares por tiraje"
+    },
+    {
+      "id": 2, "icon": "🎨", "title": "Impresión Offset Color",
+      "desc": "Reproducción fiel de color CMYK para portadas, insertos y publicaciones a color con acabado profesional.",
+      "detail": "Registro perfecto 4 tintas"
+    },
+    {
+      "id": 3, "icon": "📗", "title": "Fabricación de Libros",
+      "desc": "Proceso completo: impresión, doblado, alzado, cosido al hilo y encuadernación en pasta blanda o dura.",
+      "detail": "Pasta blanda y pasta dura"
+    },
+    {
+      "id": 4, "icon": "📓", "title": "Agendas y Libretas",
+      "desc": "Diseño y fabricación de agendas personalizadas, libretas, cuadernos con argollado o encuadernación especial.",
+      "detail": "Formatos personalizados"
+    },
+    {
+      "id": 5, "icon": "✂️", "title": "Acabados Especiales",
+      "desc": "Laminado mate/brillante, reserva UV, troquelado, grafado, plastificado y demás acabados para un producto premium.",
+      "detail": "UV · Laminado · Troquel"
+    },
+    {
+      "id": 6, "icon": "🚚", "title": "Cobertura Nacional",
+      "desc": "Desde Medellín enviamos a todo Colombia. Manejo logístico, empaque y entrega con tracking de tu pedido.",
+      "detail": "Envíos a todo Colombia"
+    }
+  ],
+  "contact": {
+    "telefono": "+57 (4) 000 0000",
+    "email": "contacto@instapress.com.co",
+    "horario": "Lun–Vie 8am–6pm · Sáb 8am–1pm",
+    "ciudad": "Medellín, Antioquia, Colombia"
+  }
+}
